@@ -2,6 +2,9 @@
 
 This project analyzes signup, event, payment, paywall, and marketing data with DuckDB SQL, Python, Streamlit, and PDF reporting.
 
+**Live dashboard:** [Open the public Streamlit app](https://animall-data-analyst-2wfjqjzh9ohyifbzkpn9ba.streamlit.app/)
+**Reviewer notes:** [Read the analysis notes](./ANALYSIS_NOTES.md)
+
 ## Deliverables
 
 - `sql/animall_analysis.sql`: executable DuckDB analysis
