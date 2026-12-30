@@ -1,0 +1,107 @@
+{
+  "users": {
+    "rows": 77165,
+    "missing": {
+      "user_id": 0,
+      "signup_at": 0,
+      "state": 1088,
+      "device_ram_tier": 0,
+      "acquisition_channel": 0,
+      "campaign_id": 16306,
+      "is_internal": 0
+    },
+    "duplicate_rows": 0,
+    "internal_accounts": 140,
+    "state_values": {
+      "Uttar Pradesh": 17989,
+      "Rajasthan": 12891,
+      "Haryana": 9127,
+      "Madhya Pradesh": 8093,
+      "Bihar": 7601,
+      "Punjab": 6000,
+      "Maharashtra": 4597,
+      "Gujarat": 4582,
+      "UP": 2710,
+      "uttar pradesh": 1592,
+      "NaN": 1088,
+      "MP": 895
+    },
+    "channel_values": {
+      "influencer": 22163,
+      "meta": 18979,
+      "organic": 16306,
+      "google": 15565,
+      "referral": 4152
+    }
+  },
+  "events": {
+    "rows": 368434,
+    "missing": {
+      "event_id": 0,
+      "user_id": 0,
+      "event_ts": 0,
+      "event_name": 0,
+      "app_version": 0
+    },
+    "duplicate_rows": 5445,
+    "duplicate_event_ids": 10890,
+    "event_values": {
+      "view_listing": 247899,
+      "contact_seller": 66587,
+      "paywall_view": 43499,
+      "payment_start": 10449
+    }
+  },
+  "payments": {
+    "rows": 13471,
+    "missing": {
+      "payment_id": 0,
+      "gateway_txn_id": 0,
+      "user_id": 0,
+      "created_at_utc": 0,
+      "plan": 0,
+      "amount_inr": 0,
+      "status": 0,
+      "app_version": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_gateway_rows": 632,
+    "gateway_duplicate_ids": 316,
+    "status_values": {
+      "success": 8890,
+      "failed": 4118,
+      "refunded": 463
+    },
+    "plan_values": {
+      "12_month": 7433,
+      "1_month": 6038
+    }
+  },
+  "paywall_test": {
+    "rows": 6110,
+    "missing": {
+      "user_id": 0,
+      "variant": 0,
+      "assigned_at": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_user_rows": 140,
+    "variant_values": {
+      "B": 3055,
+      "A": 3055
+    }
+  },
+  "marketing_spend": {
+    "rows": 600,
+    "missing": {
+      "date": 0,
+      "channel": 0,
+      "campaign_id": 0,
+      "spend_inr": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "platform_installs": 0
+    },
+    "duplicate_rows": 0
+  }
+}

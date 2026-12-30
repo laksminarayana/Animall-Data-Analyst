@@ -1,0 +1,26 @@
+{
+  "A": {
+    "assigned_users": 3011,
+    "paid_users": 895,
+    "conversion_pct": 29.72,
+    "ci95_low_pct": 28.12,
+    "ci95_high_pct": 31.38,
+    "net_revenue_per_assigned": 143.11,
+    "refund_rate_pct": 1.63
+  },
+  "B": {
+    "assigned_users": 3009,
+    "paid_users": 1131,
+    "conversion_pct": 37.59,
+    "ci95_low_pct": 35.87,
+    "ci95_high_pct": 39.33,
+    "net_revenue_per_assigned": 111.01,
+    "refund_rate_pct": 1.79
+  },
+  "absolute_lift_pct_points": 7.86,
+  "relative_lift_pct": 26.45,
+  "lift_ci95_low_pct_points": 5.48,
+  "lift_ci95_high_pct_points": 10.24,
+  "z_stat": 6.4554,
+  "p_value": 1.0793087637462736e-10
+}

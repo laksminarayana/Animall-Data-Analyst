@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+
+# Source and row-level user data; do not publish.
+/data/
+/animall.duckdb
+/outputs/dashboard_data/*
+
+# Aggregated tables required to run the hosted dashboard.
+!/outputs/dashboard_data/analysis_summary.json
+!/outputs/dashboard_data/experiment_stats.json
+!/outputs/dashboard_data/conversion_driver_summary.json
+!/outputs/dashboard_data/budget_recommendation.json
+!/outputs/dashboard_data/weekly_conversion.csv
+!/outputs/dashboard_data/weekly_channel_conversion.csv
+!/outputs/dashboard_data/weekly_ram_conversion.csv
+!/outputs/dashboard_data/weekly_app_conversion.csv
+!/outputs/dashboard_data/channel_conversion.csv
+!/outputs/dashboard_data/ram_conversion.csv
+!/outputs/dashboard_data/app_version_conversion.csv
+!/outputs/dashboard_data/state_conversion.csv
+!/outputs/dashboard_data/funnel.csv
+!/outputs/dashboard_data/marketing_channel.csv
+!/outputs/dashboard_data/campaign_performance.csv

@@ -1,0 +1,27 @@
+{
+  "incremental_budget_inr": 300000,
+  "allocation": [
+    {
+      "campaign_id": "REF_IN_APP",
+      "amount_inr": 150000,
+      "reason": "Best observed CAC and ROAS; release in measured tranches."
+    },
+    {
+      "campaign_id": "G_UAC_2",
+      "amount_inr": 100000,
+      "reason": "Best-performing paid-media campaign by observed ROAS."
+    },
+    {
+      "campaign_id": "G_UAC_1",
+      "amount_inr": 50000,
+      "reason": "Paid conversion and ROAS exceed Meta and influencer campaigns."
+    }
+  ],
+  "incremental_hold_inr": {
+    "INF_REELS": 0,
+    "M_BUYER": 0,
+    "M_SELLER": 0
+  },
+  "review_condition": "Release in weekly tranches; compare marginal paid-user CAC and net revenue to the observed campaign baseline. Change allocation if performance degrades or a holdout shows weak incrementality.",
+  "caveat": "Historical attributed performance does not guarantee that added spend will scale at the same efficiency."
+}

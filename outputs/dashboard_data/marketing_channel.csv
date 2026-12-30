@@ -1,0 +1,6 @@
+channel,spend,impressions,clicks,platform_installs,actual_signups,cost_per_platform_install,cost_per_actual_signup,paid_users,paid_conversion_pct,customer_acquisition_cost,net_revenue,revenue_per_signup,roas
+referral,73693.22,1143916.0,23362.0,5231.0,4144,14.09,17.78,708.0,17.08,104.09,311594.0,75.19,4.23
+google,496494.88,4130032.0,86726.0,19420.0,15539,25.57,31.95,1930.0,12.42,257.25,908817.0,58.49,1.83
+influencer,203965.15,7259330.0,149399.0,33050.0,22123,6.17,9.22,316.0,1.43,645.46,151598.0,6.85,0.74
+meta,1136460.57,5142750.0,108332.0,24005.0,18943,47.34,59.99,1768.0,9.33,642.79,824026.0,43.5,0.73
+organic,0.0,0.0,0.0,0.0,16276,,0.0,2097.0,12.88,0.0,988287.0,60.72,
