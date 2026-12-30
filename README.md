@@ -2,8 +2,11 @@
 
 This project analyzes signup, event, payment, paywall, and marketing data with DuckDB SQL, Python, Streamlit, and PDF reporting.
 
-**Live dashboard:** [Open the public Streamlit app](https://animall-data-analyst-2wfjqjzh9ohyifbzkpn9ba.streamlit.app/)
-**Reviewer notes:** [Read the analysis notes](./ANALYSIS_NOTES.md)
+## Live dashboard
+
+[Open the public Streamlit app](https://animall-data-analyst-2wfjqjzh9ohyifbzkpn9ba.streamlit.app/)
+
+[Read the analysis notes](./ANALYSIS_NOTES.md)
 
 ## Deliverables
 
@@ -51,15 +54,6 @@ The dashboard is configured for Streamlit Community Cloud. Connect the GitHub re
 - Weeks run Monday through Sunday in IST.
 - Payment UTC timestamps are converted to IST before analysis.
 - App 6.2, 6.1, and 6.0 conversion is attributed from the earliest app event, with payment fallback.
-
-## 45-minute interview explanation
-
-1. **Data quality (5–7 minutes):** explain internal-account exclusion, state normalization, event and gateway deduplication, and paywall assignment deduplication.
-2. **SQL (8–10 minutes):** trace `users_clean`, `payments_clean`, `user_payments`, funnel CTEs, marketing joins, and the A/B table.
-3. **Conversion (8–10 minutes):** show weekly drop-off, early-versus-late period, channel mix, app version, RAM, and funnel evidence.
-4. **Marketing (5–7 minutes):** distinguish platform-reported installs from registrations and paid-user CAC from nominal install cost.
-5. **Experiment (5–7 minutes):** explain the two-proportion z-test, Wilson intervals, lift CI, and why revenue quality matters.
-6. **Limitations and actions (5 minutes):** distinguish correlation from causation and explain the next experiments.
 
 ## Key assumptions
 
